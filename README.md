@@ -2,33 +2,36 @@
 
 휴대폰이나 다른 컴퓨터의 브라우저에서 PC 화면을 보고 마우스와 키보드로 조작하는 원격제어 프로그램입니다.
 
-**[다운로드](https://github.com/appzen-io/uniview-releases/releases)**
+**[Windows용 받기](https://github.com/appzen-io/uniview-releases/releases/latest/download/UniView-Windows-Setup.exe)** (Windows 10 이상, 64비트) · **[Mac용 받기](https://github.com/appzen-io/uniview-releases/releases/latest/download/UniView-Mac.dmg)** (macOS 12 이상)
 
-> **시험판입니다.** Windows에서 처음 시험하는 버전이라 제대로 동작하지 않을 수 있습니다. 무료이고, 한 사람이 PC 한 대를 등록할 수 있습니다.
+> **시험판입니다.** 제대로 동작하지 않을 수 있습니다. 무료이고, 한 사람이 PC 한 대를 등록할 수 있습니다.
 
 ## 설치하기 전에
 
 설치하고 계정에 추가하면 **그 계정의 주인이 이 PC의 화면을 보고 조작할 수 있습니다.** 지우기 전까지는 PC가 켜져 있는 동안 언제든 접속할 수 있습니다. PC 주인이 허락한 경우에만 설치하세요.
 
-## Windows에 설치 (Windows 10 이상, 64비트)
+## 설치
 
-1. `UniView-…-Windows.zip`을 받아 오른쪽 클릭하고 **압축 풀기**를 누릅니다.
-2. 풀린 폴더에서 `install.cmd`를 두 번 누릅니다. 아직 Microsoft의 개발자 인증을 받지 않아 “Windows의 PC 보호” 창이 나올 수 있습니다. **추가 정보**를 누르고 **실행**을 누릅니다.
-3. 처음 설치할 때 화면을 보내는 데 필요한 ffmpeg(약 120MB)를 [공식 배포처](https://github.com/GyanD/codexffmpeg/releases)에서 받습니다.
-4. 브라우저가 열리면 **회원가입**을 누르고 패스키를 만든 뒤 **추가**를 누릅니다.
-5. 이어서 나오는 QR을 휴대폰 카메라로 찍고 **로그인**을 누릅니다. 다른 PC에서는 [uniview.appzen.io](https://uniview.appzen.io)를 열어 **코드로 로그인**을 누르고 QR 아래의 코드를 넣습니다.
-6. PC 목록에서 이 PC에 **연결**합니다. 처음 연결하는 기기에서는 이 PC에 나온 6자리 연결 코드를 입력합니다.
+**Windows**: 받은 파일을 두 번 누르고 **설치**를 누릅니다. 아직 Microsoft의 개발자 인증을 받지 않아 “Windows의 PC 보호” 창이 나올 수 있습니다. **추가 정보**를 누르고 **실행**을 누릅니다. 백신이 막으면 끄거나 예외로 넣기 전에 [알려 주세요](https://github.com/appzen-io/uniview-releases/issues). 막은 백신의 이름과 표시된 진단명이 있으면 해당 회사에 신고할 수 있습니다.
 
-관리자 권한은 필요 없습니다. 로그인할 때마다 저절로 켜지고 오른쪽 아래 트레이에 모니터 모양 아이콘이 나옵니다. 누가 조작 중이면 초록색으로 바뀝니다.
+**Mac**: 받은 파일을 열고 UniView를 **Applications**로 끌어 놓은 뒤 엽니다. 아직 Apple의 확인(공증)을 받지 않아 처음에는 열리지 않습니다. 경고 창을 닫고 **시스템 설정 → 개인정보 보호 및 보안**을 아래로 내려 UniView 옆의 **그래도 열기**를 누르세요. macOS가 물으면 **화면 및 시스템 오디오 녹화**와 **손쉬운 사용**(macOS 27은 **기기 제어 및 데이터 접근**)에서 UniView를 켭니다.
+
+## 시작하기
+
+1. 브라우저가 열리면 **회원가입**을 누르고 패스키를 만든 뒤 **추가**를 누릅니다.
+2. 이어서 나오는 QR을 휴대폰 카메라로 찍고 **로그인**을 누릅니다. 다른 PC에서는 [uniview.appzen.io](https://uniview.appzen.io)를 열어 **코드로 로그인**을 누르고 QR 아래의 코드를 넣습니다.
+3. PC 목록에서 이 PC에 **연결**합니다. 처음 연결하는 기기에서는 이 PC에 나온 6자리 연결 코드를 입력합니다. 알림창이 안 보이면 UniView 아이콘을 누르면 나옵니다.
+
+아이콘은 Windows는 오른쪽 아래 트레이(안 보이면 **^**), Mac은 화면 위 메뉴 막대에 있습니다. 누가 조작 중이면 초록색으로 바뀝니다. 로그인할 때마다 저절로 켜지고, 새 버전은 아무도 조작하지 않을 때 저절로 설치됩니다.
 
 ## 끊기와 지우기
 
-- **지금 바로 끊기**: 트레이 아이콘 → **원격 연결 끊기**
-- **잠시 끄기**: 트레이 아이콘 → **UniView 끝내기** (다음에 로그인하면 다시 켜집니다)
-- **완전히 지우기**: 압축을 푼 폴더의 `uninstall.cmd`를 두 번 누릅니다.
+- **지금 바로 끊기**: 아이콘 → **원격 연결 끊기**
+- **잠시 끄기**: 아이콘 → **UniView 끝내기** (다음에 로그인하면 다시 켜집니다)
+- **완전히 지우기**: Windows는 **설정 → 앱 → 설치된 앱**에서 UniView를 제거합니다. Mac은 터미널에서 `/Applications/UniView.app/Contents/MacOS/uniview-agent uninstall`을 실행합니다.
 
 ## 아직 안 되는 것
 
-잠금 화면, 관리자 확인 창(UAC), 관리자 권한으로 켠 프로그램은 조작할 수 없습니다.
+Windows에서 잠금 화면, 관리자 확인 창(UAC), 관리자 권한으로 켠 프로그램은 조작할 수 없습니다.
 
-오픈 소스 라이선스는 압축 파일 안의 `licenses.txt`에 있습니다.
+오픈 소스 라이선스는 설치된 폴더의 `licenses.txt`(Mac은 앱 안의 `Contents/Resources`)에 있습니다. 함께 들어 있는 ffmpeg와 x264의 소스는 릴리스의 `ffmpeg-mac-source.tar.xz`, `ffmpeg-windows-source.tar`입니다.
